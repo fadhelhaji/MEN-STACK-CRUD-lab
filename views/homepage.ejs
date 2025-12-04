@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>CarLog showroom</h1>
+    <button><a href="/cars/new">Add New Car</a></button>
+
+        <% allCars.forEach(oneCar => { %>
+        <p><a href="/cars/<%= oneCar._id %>" ><%= oneCar.name %></a></p>
+    
+        <%}); %>
+
+</body>
+</html>

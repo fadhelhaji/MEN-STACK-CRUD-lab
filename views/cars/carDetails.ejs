@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Car Details</h1>
+    <%= foundCar.name %>
+    <%= foundCar.model %>
+    <%= foundCar.description %>
+
+    <button><a href="/cars/<%= foundCar._id %>/edit">Edit Car</a></button>
+
+    <form action="/cars/<%= foundCar._id%>?_method=delete" method="post">
+
+        <button type="submit">Delete Car</button>
+
+    </form>
+</body>
+</html>

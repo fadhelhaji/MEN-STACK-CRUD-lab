@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="/cars/<%= foundCar._id %>?_method=PUT" method="post">
+        <label for="name"></label>
+        <input id="name" type="text" name="name" value="<%= foundCar.name %>">
+
+        <label for="model"></label>
+        <input id="model" type="text" name="model">
+
+        <label for="description"></label>
+        <input id="description" type="text" name="description">
+
+        <button><a href=""></a>Edit</button>
+    </form>
+</body>
+</html>
